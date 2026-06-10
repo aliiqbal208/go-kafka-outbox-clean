@@ -1,0 +1,23 @@
+# Compiled binaries
+/web
+/worker
+*.exe
+*.out
+
+# Test & coverage artifacts
+*.test
+coverage.out
+
+# Local env / secrets
+*.local
+
+# IDE / editor
+.idea/
+
+# OS
+.DS_Store
+
+# Local Claude settings
+.claude/settings.local.json
+config.bat
+node_modules

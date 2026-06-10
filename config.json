@@ -1,0 +1,45 @@
+{
+  "app": {
+    "name": "go-kafka-outbox-clean"
+  },
+  "web": {
+    "prefork": false,
+    "port": 3000
+  },
+  "log": {
+    "level": 6
+  },
+  "database": {
+    "username": "root",
+    "password": "",
+    "host": "localhost",
+    "port": 5432,
+    "name": "go-kafka-outbox-clean",
+    "pool": {
+      "idle": 10,
+      "max": 100,
+      "lifetime": 300
+    }
+  },
+  "kafka": {
+    "bootstrap": {
+      "servers": "localhost:9092"
+    },
+    "group": {
+      "id": "go-kafka-outbox-clean"
+    },
+    "auto": {
+      "offset": {
+        "reset": "earliest"
+      }
+    },
+    "producer": {
+      "enabled": false
+    }
+  },
+  "outbox": {
+    "poll_interval_seconds": 5,
+    "batch_size": 100,
+    "max_retries": 5
+  }
+}
